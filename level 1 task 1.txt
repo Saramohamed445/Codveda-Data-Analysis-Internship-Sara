@@ -1,0 +1,22 @@
+# Task 1: Data Cleaning and Preprocessing - Level 1
+
+**Dataset Used:**  
+House Prediction Data Set (raw CSV - space separated, no headers)
+
+**What I Did:**
+- Loaded the raw file using `pd.read_csv(..., sep='\s+', header=None)`
+- Added correct column names (Boston Housing columns)
+- Removed duplicate rows
+- Handled missing values using median imputation
+- Standardized numeric columns (rounded to 2 decimal places)
+
+**Results:**
+- Shape before cleaning: (506, 14)
+- Shape after cleaning: (506, 14)
+- Missing values: 0
+- Duplicates: 0
+
+**Output File:**  
+`cleaned_house_prices.csv` (ready for EDA)
+
+**Tools:** Python, Pandas

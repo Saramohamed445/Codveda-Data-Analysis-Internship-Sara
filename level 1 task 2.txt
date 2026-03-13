@@ -1,0 +1,23 @@
+# Task 2: Exploratory Data Analysis (EDA) - Level 1
+
+**Dataset Used:** Iris Dataset (iris.csv)
+
+**What I Did:**
+- Loaded the clean iris dataset
+- Generated descriptive statistics (info + describe)
+- Created Correlation Heatmap
+- Created Pairplot with hue='species' (shows relationships between all features)
+- Created Boxplot for Petal Length by Species
+
+**Key Insights:**
+- Strong positive correlation between petal_length and petal_width (0.96)
+- Setosa is clearly separated from Versicolor and Virginica
+- Petal features are better discriminators than sepal features
+
+**Visualizations:**
+- Correlation Matrix
+- Full Pairplot
+- Boxplot
+
+**Tools:** Pandas, Seaborn, Matplotlib
+

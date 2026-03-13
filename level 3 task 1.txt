@@ -1,0 +1,44 @@
+# Level 3 - Task 1: Predictive Modeling (Classification)
+
+## Dataset Used
+- **churn-bigml-80.csv** (2666 rows - 80% من بيانات الـ Customer Churn)
+- Target: **Churn** (Yes/No - binary classification)
+
+## Objectives Achieved
+- ✅ Preprocessing: Categorical encoding + Feature Scaling (StandardScaler)
+- ✅ Trained 3 classification models: Logistic Regression, Decision Tree, Random Forest
+- ✅ Evaluated models using Accuracy, Precision, Recall, F1-Score
+- ✅ Performed Hyperparameter Tuning using GridSearchCV on Random Forest
+- ✅ Generated Confusion Matrix + Feature Importance plot
+
+## What I Did
+- Encoded International plan, Voice mail plan, and Churn
+- Selected 11 important features
+- Scaled the data
+- Split into train/test (80/20)
+- Trained and compared 3 models
+- Applied GridSearchCV for best parameters
+- Evaluated the best model with full metrics and visualizations
+
+## Results
+- Best Model: **Random Forest** (after tuning)
+- Best Parameters: {'max_depth': 20, 'min_samples_split': 5, 'n_estimators': 200}
+- Accuracy after Tuning: **0.940** (94%)
+- Full Classification Report and Confusion Matrix generated
+- Feature Importance: Total day minutes, Customer service calls, etc.
+
+## Visualizations Included
+- Comparison table of the 3 models (Accuracy, Precision, Recall, F1)
+- Confusion Matrix (Best Model)
+- Feature Importance Bar Chart
+
+## Tools & Libraries Used
+- Python, pandas
+- scikit-learn (LogisticRegression, DecisionTreeClassifier, RandomForestClassifier, GridSearchCV, metrics)
+- matplotlib & seaborn (for visualization)
+
+## Files in this folder
+- Level3_Task1_Classification.ipynb
+- churn-bigml-80.csv
+- README_Task1_Level3_Classification.md
+

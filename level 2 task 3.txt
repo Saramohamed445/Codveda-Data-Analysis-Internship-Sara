@@ -1,0 +1,41 @@
+# Level 2 - Task 3: Clustering Analysis (K-Means)
+
+## Dataset Used
+- **iris.csv** (Classic Iris Dataset - 150 samples, 4 features + species label)
+
+## Objectives Achieved
+- ✅ Preprocessed the data using **StandardScaler**
+- ✅ Determined the optimal number of clusters using **Elbow Method**
+- ✅ Applied **K-Means Clustering** (K=3)
+- ✅ Visualized the clusters with scatter plot
+- ✅ Compared clusters with actual species using crosstab
+
+## What I Did
+- Selected numerical features: sepal_length, sepal_width, petal_length, petal_width
+- Scaled the features
+- Used Elbow Method to confirm K=3 is optimal
+- Trained K-Means model
+- Created clear visualizations
+- Evaluated clustering quality by comparing with real species labels
+
+## Results & Insights
+- Optimal number of clusters = **3** (confirmed by Elbow Method)
+- The 3 clusters match the 3 species very well:
+  - Cluster 1 → Setosa (perfect separation)
+  - Cluster 0 & 2 → Versicolor and Virginica (good separation)
+- Petal features (petal_length & petal_width) are the best discriminators
+
+## Visualizations Included
+- Elbow Method plot (showing optimal K=3)
+- K-Means Clusters Scatter Plot (petal_length vs petal_width)
+- Crosstab table comparing Clusters vs Actual Species
+
+## Tools & Libraries Used
+- Python, pandas
+- scikit-learn (KMeans, StandardScaler)
+- matplotlib & seaborn (for visualization)
+
+## Files in this folder
+- Level2_Task3_Clustering.ipynb
+- iris.csv
+- README_Task3_Level2_Clustering.md

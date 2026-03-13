@@ -1,0 +1,25 @@
+# Level 3 - Task 3: Natural Language Processing (NLP) - Sentiment Analysis
+
+## Dataset Used
+- Sentiment dataset.csv (732 rows)
+- Column: Text (التعليقات والمنشورات)
+
+## Objectives Achieved
+- ✅ Preprocessing: Tokenization + Remove stop words + Lemmatization
+- ✅ Sentiment Analysis بـ TextBlob (Positive / Negative / Neutral)
+- ✅ Visualizations:
+  - Bar Chart: Sentiment Distribution
+  - Word Cloud: Most frequent words
+
+## Results
+- Most common words: moment, day, new, world, love, friend, heart, time...
+- Sentiment Distribution: Positive / Neutral / Negative
+
+## Files
+- Level3_Task3_NLP_Sentiment.ipynb
+- Sentiment dataset.csv
+- README_Task3.md
+
+## Tools Used
+Python, NLTK, TextBlob, WordCloud, pandas, matplotlib
+

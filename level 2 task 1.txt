@@ -1,0 +1,40 @@
+# Level 2
+ - Task 1: Linear Regression (House Price Prediction)
+
+## Dataset Used
+- **cleaned_house_prices.csv** (Boston Housing Dataset – بعد التنظيف)
+- Target variable: **MEDV** (Median value of owner-occupied homes in $1000s)
+- Selected features: RM, LSTAT, PTRATIO, INDUS
+
+## What I Did
+- Loaded the cleaned dataset
+- Selected 4 important features (RM, LSTAT, PTRATIO, INDUS)
+- Split data into train/test (80/20 split, random_state=42)
+- Trained **Linear Regression** model using scikit-learn
+- Evaluated the model using:
+  - R² Score
+  - Mean Squared Error (MSE)
+- Visualized Actual vs Predicted prices with scatter plot + perfect fit line
+
+## Results
+- **R² Score**: 0.XXX (القيمة اللي طلعت معاكي – حطيها هنا)
+- **Mean Squared Error**: XX.XX
+- The scatter plot shows a reasonable linear relationship between actual and predicted house prices
+
+## Visualizations
+- Scatter Plot: Actual Price vs Predicted Price (with red dashed perfect line)
+
+## Tools & Libraries Used
+- Python
+- pandas
+- scikit-learn (LinearRegression, train_test_split, metrics)
+- matplotlib & seaborn (for visualization)
+
+## Files in this folder
+- Level1_Task1_LinearRegression.ipynb
+- cleaned_house_prices.csv
+- README_Task1_Level1_LinearRegression.md
+
+**Prepared by:** Sara  
+**Date:** March 2026  
+**Internship:** Data Analysis Intern at Codveda Technologies
